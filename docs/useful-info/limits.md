@@ -76,6 +76,7 @@ Dictionary keys also count, which is why 5,000 simple key-value pairs consume th
 | Total codespaces | 49, or 50 including the base |
 | Build limit | 256 blocks |
 | Render distance | 7 chunks |
+| Resource pack size | 10 MiB by default; 40 MiB with the Increase Pack Size addon |
 | Plot-name length | 128 characters total; 32 non-MiniMessage/text-code characters |
 | Special characters in a plot name | 19, regardless of rank |
 
