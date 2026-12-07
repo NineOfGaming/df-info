@@ -118,7 +118,7 @@ Each entry corresponds to a parameter shown in an action's chest.
     optional?: boolean;
     note?: string;
     description?: string;
-    default?: Item;
+    default_value?: Item;
   };
 }
 ```

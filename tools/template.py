@@ -320,8 +320,10 @@ def _validate_item(
         for field in ("plural", "optional"):
             if field in data and not isinstance(data[field], bool):
                 _issue(errors, f"{path}.data.{field}", "must be a boolean")
-        if "default" in data:
-            _validate_item(data["default"], f"{path}.data.default", errors, warnings)
+        if "default_value" in data:
+            _validate_item(
+                data["default_value"], f"{path}.data.default_value", errors, warnings
+            )
 
 
 def _validate_args(
