@@ -3,6 +3,9 @@
 This repository collects reference information and exported metadata for
 [DiamondFire](https://mcdiamondfire.com/).
 
+Server Version: 26.3  
+Supported Versions: 26.3
+
 ## Repository contents
 
 - [`actiondump/`](actiondump/) contains the DiamondFire actiondump as JSON.  

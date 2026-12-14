@@ -18,8 +18,10 @@ The stored object has this general shape:
 
 - `author` is the player who picked up the code line or template.
 - `name` is generated dynamically from the beginning of the code line.
-- `version` is the template-encoding version; I've only seen `1`.
+- `version` is the template-encoding version; current templates use `2`.
 - `code` contains the encoded block data.
+
+Older templates may use version `1`.
 
 ## Encoding
 
