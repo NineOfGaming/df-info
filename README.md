@@ -4,7 +4,7 @@ This repository collects reference information and exported metadata for
 [DiamondFire](https://mcdiamondfire.com/).
 
 Server Version: 26.3  
-Supported Versions: 26.3
+Supported Versions: 26.3, 26.4
 
 ## Repository contents
 
