@@ -1,10 +1,16 @@
-# df-info
+# diamondfire-reference
 
-This repository collects reference information and exported metadata for
-[DiamondFire](https://mcdiamondfire.com/).
+An actively maintained, unofficial technical reference for the  
+DiamondFire Minecraft server, covering its coding system, internal  
+data formats, runtime behavior and exported action metadata.
 
-Server Version: 26.3  
-Supported Versions: 26.3, 26.4
+[DiamondFire](https://mcdiamondfire.com/)
+
+## Version information
+
+- DiamondFire patch: 9.1
+- Minecraft server version: 26.3
+- Supported Minecraft versions: 26.3, 26.4
 
 ## Repository contents
 
